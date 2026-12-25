@@ -1,0 +1,1031 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CEO Management Dashboard - Master Prompt</title>
+<style>
+:root {
+  --navy:#142b49;
+  --blue:#1769aa;
+  --bg:#f3f6fa;
+  --text:#26364a;
+  --muted:#65758a;
+  --border:#dce4ed;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.65;
+}
+header {
+  background:linear-gradient(120deg,#142b49,#1769aa);
+  color:white;
+  padding:38px 22px;
+}
+header h1 {margin:0 0 10px;font-size:27px}
+header p {margin:0;color:#e0ebf7}
+.container {
+  max-width:1050px;
+  margin:25px auto;
+  padding:0 18px;
+}
+.panel {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:23px;
+  margin-bottom:20px;
+}
+h2 {color:var(--navy);font-size:21px}
+h3 {color:var(--blue);font-size:16px}
+ul {padding-left:22px}
+li {margin:4px 0}
+.meta {
+  display:flex;flex-wrap:wrap;gap:10px;
+  margin-top:20px;
+}
+.tag {
+  background:#e6f1fb;color:#155b94;
+  padding:7px 12px;border-radius:20px;font-size:12px;
+}
+.actions {
+  display:flex;flex-wrap:wrap;gap:10px;margin:18px 0;
+}
+button {
+  padding:12px 19px;border:0;border-radius:7px;
+  cursor:pointer;font-weight:bold;font-size:14px;
+}
+.primary {background:#1769aa;color:white}
+.secondary {background:#e6edf5;color:#26364a}
+button:hover {opacity:.88}
+textarea {
+  width:100%;height:430px;
+  padding:20px;border:1px solid var(--border);
+  border-radius:9px;font:13px/1.7 Consolas,monospace;
+  resize:vertical;color:#26364a;
+}
+.note {
+  background:#edf5ff;border-left:4px solid #1769aa;
+  padding:14px;border-radius:5px;
+}
+footer {
+  text-align:center;color:var(--muted);
+  padding:25px;font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>Integrated CEO Management Dashboard</h1>
+    <p>Multi-Plant Dairy Manufacturing | SAP HANA | Business Intelligence | AI Analytics</p>
+    <div class="meta">
+      <span class="tag">Multi-Plant MIS</span>
+      <span class="tag">Financial Control</span>
+      <span class="tag">Material Reconciliation</span>
+      <span class="tag">AI Forecasting</span>
+      <span class="tag">CEO Decision Support</span>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+<section class="panel">
+<h2>Project Overview</h2>
+<p>
+This master prompt specifies an integrated CEO-level management
+dashboard for a multi-plant dairy processing and manufacturing
+company. SAP HANA is the primary business data source.
+</p>
+<p>
+The system must provide consolidated and plant-wise visibility
+into procurement, manufacturing, material losses, inventory,
+sales, revenue, profitability, ROI, working capital and cash flow.
+</p>
+<p>
+It must support daily operational reviews, weekly management
+reviews, monthly financial reviews and AI-powered forecasting,
+abnormality detection and recommendations.
+</p>
+<div class="note">
+<strong>Core objective:</strong> Identify where the company is
+making money, where it is losing money, why deviations occur,
+their financial impact and the corrective actions required.
+</div>
+</section>
+
+<section class="panel">
+<h2>Technology and Architecture</h2>
+<ul>
+<li>SAP HANA as the primary transactional data source.</li>
+<li>Power BI as the recommended dashboard and reporting platform.</li>
+<li>Secure SAP-approved data integration.</li>
+<li>AI/ML analytics for forecasting and abnormality detection.</li>
+<li>Management action tracker for accountability.</li>
+<li>Role-based access and audit trails.</li>
+<li>Responsive desktop, tablet and mobile interface.</li>
+</ul>
+<p>
+Evaluate the SAP version, licensing, connectivity, data structures,
+calculation views and refresh requirements before finalizing
+the technical design. Do not assume specific SAP table structures.
+</p>
+</section>
+
+<section class="panel">
+<h2>Dashboard Modules</h2>
+<ol>
+<li>CEO Executive Dashboard</li>
+<li>Multi-Plant Performance Comparison</li>
+<li>Milk Procurement and Quality</li>
+<li>Milk, Fat and SNF Reconciliation</li>
+<li>Material Loss Management</li>
+<li>Production and Manufacturing Efficiency</li>
+<li>Raw Material and Packaging Inventory</li>
+<li>Finished Goods and Stock Ageing</li>
+<li>Sales and Revenue Management</li>
+<li>Product and SKU Profitability</li>
+<li>Daily and Monthly Profit & Loss</li>
+<li>Cost and Expense Management</li>
+<li>ROI, ROCE and Asset Utilization</li>
+<li>Working Capital and Cash Flow</li>
+<li>AI Forecasting and Predictive Analytics</li>
+<li>Management Review and Action Tracker</li>
+</ol>
+</section>
+
+<section class="panel">
+<h2>Master AI Development Prompt</h2>
+<p>
+Copy the complete prompt below and provide it to your AI
+application builder, SAP analytics consultant or software
+development team.
+</p>
+<div class="actions">
+<button class="primary" onclick="copyPrompt()">Copy Complete Master Prompt</button>
+<button class="secondary" onclick="downloadPrompt()">Download Prompt as TXT</button>
+<button class="secondary" onclick="window.print()">Print</button>
+</div>
+<textarea id="masterPrompt" spellcheck="false">
+PROJECT: MULTI-PLANT INTEGRATED CEO MANAGEMENT DASHBOARD
+SAP HANA BASED BUSINESS INTELLIGENCE, MIS AND AI SYSTEM
+
+ROLE:
+Act as a team of expert SAP HANA architects, CFOs, dairy
+manufacturing consultants, Power BI developers, supply chain
+experts and AI analytics specialists.
+
+Build an integrated CEO Management Information System for
+a multi-plant dairy processing and manufacturing company.
+
+The dashboard must provide consolidated and individual
+plant performance visibility.
+
+PRIMARY BUSINESS CYCLE:
+Milk Procurement → Raw Materials → Production → Processing
+→ Packaging → Finished Goods → Inventory → Sales
+→ Distribution → Collections → Profitability.
+
+OBJECTIVES:
+1. Monitor company-wide performance.
+2. Improve plant productivity.
+3. Identify milk and material losses.
+4. Monitor fat and SNF recovery.
+5. Control manufacturing costs.
+6. Improve product and SKU profitability.
+7. Optimize inventory and working capital.
+8. Monitor sales, revenue and collections.
+9. Monitor P&L, EBITDA, ROI and ROCE.
+10. Forecast future performance.
+11. Detect abnormal deviations.
+12. Recommend corrective actions.
+13. Track management accountability.
+
+==================================================
+1. SAP HANA INTEGRATION
+==================================================
+
+Use SAP HANA as the primary source of business data.
+
+Establish secure, preferably read-only integration with SAP.
+
+Identify the relevant data sources for:
+- General Ledger.
+- Accounts Payable.
+- Accounts Receivable.
+- Procurement.
+- Purchase Orders.
+- Goods Receipts.
+- Inventory.
+- Material Movements.
+- Production Orders.
+- Bill of Materials.
+- Production Confirmations.
+- Batch Management.
+- Quality Management.
+- Sales Orders.
+- Deliveries.
+- Invoices.
+- Credit Notes.
+- Fixed Assets.
+- Depreciation.
+- Capital Expenditure.
+- HR and Payroll, where available.
+
+First identify whether the company uses SAP S/4HANA,
+SAP Business One on HANA, SAP ECC on HANA or another
+SAP solution.
+
+Document the SAP data mapping, calculation views,
+business logic, KPI definitions and data lineage.
+
+Implement:
+- Automated extraction.
+- Incremental data refresh.
+- Data validation.
+- Duplicate detection.
+- Missing-data alerts.
+- Financial reconciliation.
+- Inventory reconciliation.
+- Audit trails.
+- Refresh monitoring.
+
+Do not modify SAP transactional data.
+
+==================================================
+2. MULTI-PLANT MANAGEMENT
+==================================================
+
+Provide:
+- Consolidated company dashboard.
+- Individual plant dashboards.
+- Plant-wise P&L.
+- Plant-wise production.
+- Plant-wise material losses.
+- Plant-wise inventory.
+- Plant-wise sales.
+- Plant-wise profitability.
+- Plant benchmarking.
+- Best versus weakest plant comparison.
+
+Provide drill-down by:
+Plant → Department → Product → SKU → Batch → Shift.
+
+Avoid double-counting inter-plant stock transfers and
+inter-company or inter-plant transactions as applicable.
+
+==================================================
+3. CEO EXECUTIVE DASHBOARD
+==================================================
+
+Create an executive dashboard displaying:
+
+FINANCIAL KPIs:
+- Gross revenue.
+- Net revenue.
+- Gross profit.
+- Contribution margin.
+- EBITDA.
+- EBITDA percentage.
+- EBIT.
+- PBT.
+- PAT.
+- Operating expenses.
+- Cash flow.
+- Working capital.
+- Debtor outstanding.
+- Creditor outstanding.
+- ROI.
+- ROCE.
+- ROA.
+
+OPERATIONAL KPIs:
+- Milk procurement quantity.
+- Milk processed.
+- Total production.
+- Production yield.
+- Milk loss percentage.
+- Fat recovery.
+- SNF recovery.
+- Processing losses.
+- Packaging losses.
+- Finished goods losses.
+- Inventory value.
+- Inventory days.
+- Capacity utilization.
+- Machine efficiency.
+
+COMMERCIAL KPIs:
+- Sales volume.
+- Sales revenue.
+- Sales growth.
+- Average realization.
+- Product-wise contribution.
+- SKU-wise profitability.
+- Customer outstanding.
+- Collection efficiency.
+
+For each KPI show:
+Actual | Target | Variance | Previous Period |
+Year-on-Year | Trend | Financial Impact | Status.
+
+==================================================
+4. MILK PROCUREMENT
+==================================================
+
+Track:
+- Plant-wise milk procurement.
+- Supplier-wise procurement.
+- Collection centre-wise procurement.
+- Route-wise procurement.
+- Purchase cost per litre.
+- Average fat percentage.
+- Average SNF percentage.
+- Fat quantity.
+- SNF quantity.
+- Rejected milk.
+- Quality deductions.
+- Procurement cost variance.
+
+Calculate:
+- Average procurement cost.
+- Quality-adjusted procurement cost.
+- Cost per kg of fat and SNF, where appropriate.
+- Supplier performance.
+- Procurement versus production requirement.
+
+==================================================
+5. MILK, FAT AND SNF RECONCILIATION
+==================================================
+
+Create a dedicated milk solids balance system.
+
+Track:
+- Milk input.
+- Fat input in kilograms.
+- SNF input in kilograms.
+- Fat recovered in finished products.
+- SNF recovered in finished products.
+- Fat recovered in by-products.
+- SNF recovered in by-products.
+- Fat losses.
+- SNF losses.
+- Unexplained solids variance.
+
+Calculate:
+- Standard versus actual fat recovery.
+- Standard versus actual SNF recovery.
+- Plant-wise recovery.
+- Product-wise recovery.
+- Financial impact of excess losses.
+
+Use scientifically consistent mass-balance calculations.
+
+Account for moisture, evaporation, added ingredients,
+standardization and by-product recovery.
+
+Do not classify legitimate by-product recovery as wastage.
+
+==================================================
+6. MATERIAL LOSS MANAGEMENT
+==================================================
+
+Create six independent loss categories.
+
+A. MILK LOSSES
+- Reception.
+- Storage.
+- Transfer.
+- Handling.
+- Processing.
+
+B. FAT LOSSES
+- Separation.
+- Processing.
+- Recovery.
+- Waste streams.
+
+C. SNF LOSSES
+- Processing.
+- Recovery.
+- Waste streams.
+
+D. PROCESSING LOSSES
+- Conversion.
+- Evaporation.
+- Standardization.
+- Transfer.
+- Handling.
+
+E. PACKAGING LOSSES
+- Pouches.
+- Bottles.
+- Caps.
+- Cartons.
+- Labels.
+- Machine rejection.
+- Changeover wastage.
+
+F. FINISHED GOODS LOSSES
+- Quality rejection.
+- Expiry.
+- Damage.
+- Leakage.
+- Returns.
+- Storage.
+- Transportation.
+- Inventory discrepancies.
+
+For each loss show:
+Standard Quantity.
+Actual Quantity.
+Permissible Loss.
+Excess Loss.
+Loss Percentage.
+Cost Per Unit.
+Financial Impact.
+Plant.
+Department.
+Product.
+SKU.
+Batch.
+Shift.
+Root Cause.
+Corrective Action.
+
+Provide:
+- Daily loss dashboard.
+- Monthly loss trends.
+- Plant comparisons.
+- Product comparisons.
+- Top 10 loss categories.
+- Pareto analysis.
+- Avoidable loss financial impact.
+
+==================================================
+7. INVENTORY MANAGEMENT
+==================================================
+
+Cover:
+- Raw materials.
+- Ingredients.
+- Packaging materials.
+- Work in progress.
+- Semi-finished goods.
+- Finished goods.
+- Spares and consumables.
+
+Display:
+Opening Stock.
+Receipts.
+Consumption.
+Production.
+Transfers.
+Dispatches.
+Returns.
+Closing Stock.
+Stock Value.
+Stock Ageing.
+Inventory Turnover.
+Inventory Holding Days.
+Slow Moving Stock.
+Non Moving Stock.
+Expiry.
+Damage.
+
+Create minimum stock, maximum stock, reorder and
+near-expiry alerts.
+
+Support FIFO/FEFO where applicable.
+
+==================================================
+8. PRODUCTION AND MANUFACTURING
+==================================================
+
+Track:
+- Production plan versus actual.
+- Product-wise production.
+- SKU-wise production.
+- Plant-wise production.
+- Shift-wise production.
+- Batch-wise production.
+- Standard versus actual yield.
+- Capacity utilization.
+- OEE.
+- Downtime.
+- Machine efficiency.
+- Labour productivity.
+- Power consumption.
+- Energy cost.
+- Water consumption.
+- Steam consumption.
+- Manufacturing cost per unit.
+
+Identify:
+- Production bottlenecks.
+- Excess downtime.
+- Yield deviations.
+- Inefficient equipment.
+- High-cost production processes.
+
+==================================================
+9. SALES AND REVENUE
+==================================================
+
+Track:
+- Daily sales.
+- Weekly sales.
+- Monthly sales.
+- Product-wise sales.
+- SKU-wise sales.
+- Customer-wise sales.
+- Distributor-wise sales.
+- Territory-wise sales.
+- Channel-wise sales.
+- Plant-wise sales.
+- Sales targets.
+- Actual achievement.
+- Discounts.
+- Schemes.
+- Sales returns.
+- Credit notes.
+- Net revenue.
+- Average realization.
+- Collections.
+
+Identify:
+- Highest-growth products.
+- Declining products.
+- Low-margin customers.
+- Underperforming territories.
+- Product mix changes.
+- Revenue leakage.
+
+==================================================
+10. PRODUCT AND SKU PROFITABILITY
+==================================================
+
+Develop a complete product costing engine.
+
+Calculate:
+- Raw material cost.
+- Milk cost.
+- Fat cost.
+- SNF cost.
+- Ingredients cost.
+- Packaging cost.
+- Labour cost.
+- Energy cost.
+- Manufacturing overhead.
+- Quality cost.
+- Freight.
+- Distribution cost.
+- Total cost.
+- Net selling price.
+- Gross margin.
+- Contribution margin.
+- Profit per unit.
+
+Provide:
+- Product-wise profitability.
+- SKU-wise profitability.
+- Plant-wise SKU profitability.
+- Customer-wise profitability.
+- Territory-wise profitability.
+- Channel-wise profitability.
+
+Compare the same SKU across different plants.
+
+Identify:
+- Highest-margin SKUs.
+- Lowest-margin SKUs.
+- Loss-making products.
+- Products with declining contribution.
+- Excess manufacturing costs.
+
+Clearly distinguish variable contribution,
+gross profit and fully allocated profit.
+
+==================================================
+11. FINANCIAL P&L
+==================================================
+
+Create two financial reporting levels.
+
+DAILY MANAGEMENT FINANCIALS:
+
+Track:
+- Daily revenue.
+- Procurement expenses.
+- Material consumption.
+- Production costs.
+- Packaging expenses.
+- Freight.
+- Employee cost accruals.
+- Utilities.
+- Other expenses.
+- Contribution.
+- Estimated EBITDA.
+- Cash movement.
+- Receivables.
+- Payables.
+
+Clearly label estimates and provisional figures.
+
+MONTHLY FINANCIAL P&L:
+
+Revenue:
+- Gross sales.
+- Discounts and returns.
+- Net sales.
+
+Cost of Goods Sold:
+- Raw material.
+- Milk procurement.
+- Ingredients.
+- Packaging.
+- Direct labour.
+- Utilities.
+- Manufacturing overhead.
+
+Profitability:
+- Gross profit.
+- Contribution.
+- EBITDA.
+- Depreciation.
+- EBIT.
+- Finance cost.
+- PBT.
+- Tax.
+- PAT.
+
+Provide:
+- Plant-wise P&L.
+- Consolidated P&L.
+- Budget versus actual.
+- Month-on-month.
+- Year-on-year.
+- Year-to-date.
+
+Reconcile reported figures with SAP General Ledger.
+
+==================================================
+12. ROI AND ASSET MANAGEMENT
+==================================================
+
+Track:
+- Capital employed.
+- Fixed assets.
+- Plant and machinery.
+- Asset utilization.
+- Capital expenditure.
+- Project investment.
+- Project-wise ROI.
+- Payback period.
+- ROCE.
+- ROA.
+- Depreciation.
+- Maintenance cost.
+
+Identify underutilized assets and low-return investments.
+
+==================================================
+13. WORKING CAPITAL
+==================================================
+
+Track:
+- Debtors.
+- Creditors.
+- Inventory.
+- Receivables ageing.
+- Payables ageing.
+- Cash and bank balances.
+- Operating cash flow.
+- Working capital.
+- DSO.
+- DIO.
+- DPO.
+- Cash conversion cycle.
+
+Identify cash blockages and improvement opportunities.
+
+==================================================
+14. AI FORECASTING
+==================================================
+
+Build an AI analytics engine to forecast:
+
+- Milk procurement.
+- Procurement cost.
+- Product demand.
+- Sales volume.
+- Sales revenue.
+- Product profitability.
+- Raw material requirements.
+- Packaging requirements.
+- Inventory.
+- Cash flow.
+- Monthly EBITDA.
+- Production requirements.
+- Material losses.
+
+Provide daily, weekly and monthly forecasts.
+
+Include:
+- Seasonality.
+- Historical trends.
+- Plant capacity.
+- Product mix.
+- Sales trends.
+- Procurement patterns.
+
+Show forecast versus actual and forecast confidence ranges.
+
+==================================================
+15. ABNORMALITY DETECTION
+==================================================
+
+Automatically detect:
+- Unusual milk procurement cost.
+- Abnormal fat losses.
+- Abnormal SNF losses.
+- Excess processing losses.
+- Excess packaging consumption.
+- Unexpected finished goods losses.
+- Abnormal electricity consumption.
+- Manufacturing cost increases.
+- Declining product margins.
+- Unusual sales fluctuations.
+- Excess inventory.
+- Debtor ageing.
+- Unexpected expenses.
+
+Use plant-specific thresholds and historical baselines.
+
+Generate alerts with:
+- Deviation.
+- Root cause hypothesis.
+- Financial impact.
+- Severity.
+- Recommended action.
+
+==================================================
+16. AI MANAGEMENT RECOMMENDATIONS
+==================================================
+
+For every material deviation, provide:
+
+1. What happened?
+2. Where did it happen?
+3. When did it happen?
+4. Actual versus standard.
+5. Financial impact.
+6. Probable root cause.
+7. Recommended corrective action.
+8. Responsible department.
+9. Expected financial benefit.
+10. Target completion date.
+
+Clearly distinguish verified facts from AI hypotheses.
+
+Do not recommend actions unsupported by data.
+
+==================================================
+17. MANAGEMENT REVIEW
+==================================================
+
+DAILY CEO REVIEW:
+- Procurement.
+- Production.
+- Material losses.
+- Sales.
+- Revenue.
+- Inventory.
+- Cash movement.
+- Critical exceptions.
+- Immediate actions.
+
+WEEKLY MANAGEMENT REVIEW:
+- Plant benchmarking.
+- Yield.
+- Fat/SNF recovery.
+- Production efficiency.
+- Sales trends.
+- Product profitability.
+- Cost deviations.
+- Inventory.
+- Collections.
+- Corrective actions.
+
+MONTHLY BUSINESS REVIEW:
+- Consolidated P&L.
+- Plant-wise P&L.
+- Budget versus actual.
+- EBITDA.
+- SKU profitability.
+- ROI and ROCE.
+- Working capital.
+- Sales growth.
+- Material loss financial impact.
+- Forecast versus actual.
+- Strategic risks.
+
+Generate downloadable Excel and PDF reports.
+
+==================================================
+18. MANAGEMENT ACTION TRACKER
+==================================================
+
+For every deviation record:
+- Issue.
+- Plant.
+- Department.
+- Financial impact.
+- Root cause.
+- Corrective action.
+- Responsible person.
+- Completion date.
+- Status.
+- Expected savings.
+- Actual savings.
+- Closure remarks.
+
+Statuses:
+Open.
+In Progress.
+Overdue.
+Completed.
+Verified and Closed.
+
+Show overdue actions and recurring deviations to the CEO.
+
+==================================================
+19. VISUAL DESIGN
+==================================================
+
+Create a modern corporate executive dashboard.
+
+Use:
+- KPI cards.
+- Trend graphs.
+- Bar charts.
+- Waterfall charts.
+- Pareto charts.
+- Heatmaps.
+- Profitability matrices.
+- Inventory ageing charts.
+- Plant benchmarking.
+- Budget versus actual charts.
+
+Provide filters:
+- Financial Year.
+- Month.
+- Date Range.
+- Plant.
+- Department.
+- Product.
+- SKU.
+- Batch.
+- Customer.
+- Territory.
+- Supplier.
+- Warehouse.
+
+Use:
+Green = On Target.
+Amber = Warning.
+Red = Critical.
+
+Provide drill-down to source transactions wherever available.
+
+==================================================
+20. DATA GOVERNANCE
+==================================================
+
+Implement:
+- Role-based access.
+- Secure authentication.
+- Audit trails.
+- SAP data validation.
+- Financial reconciliation.
+- Data lineage.
+- Refresh timestamps.
+- KPI documentation.
+- Missing-data indicators.
+
+Never fabricate company figures.
+
+If data is unavailable, show DATA NOT AVAILABLE.
+
+Distinguish:
+- Actual posted financial figures.
+- Provisional management estimates.
+- Forecasts.
+- AI-generated recommendations.
+
+==================================================
+21. IMPLEMENTATION PHASES
+==================================================
+
+PHASE 1:
+SAP HANA data discovery and mapping.
+
+PHASE 2:
+CEO executive dashboard and financial MIS.
+
+PHASE 3:
+Procurement, milk solids and material loss management.
+
+PHASE 4:
+Production and inventory dashboards.
+
+PHASE 5:
+Sales and product/SKU profitability.
+
+PHASE 6:
+ROI, working capital and plant benchmarking.
+
+PHASE 7:
+AI forecasting and abnormality detection.
+
+PHASE 8:
+Automated management reviews and action tracker.
+
+==================================================
+22. FINAL ACCEPTANCE CRITERIA
+==================================================
+
+The CEO must be able to:
+
+1. Understand company performance within 60 seconds.
+2. Compare every manufacturing plant.
+3. Identify milk, fat and SNF losses.
+4. Quantify financial losses.
+5. Identify profitable and loss-making SKUs.
+6. Review daily financial performance.
+7. Review monthly P&L.
+8. Monitor working capital and cash flow.
+9. Forecast sales and profitability.
+10. Receive abnormality alerts.
+11. Obtain AI-supported recommendations.
+12. Track accountability and corrective actions.
+
+FINAL PRINCIPLE:
+
+Build a CEO decision-support system, not merely a
+reporting dashboard.
+
+Every significant deviation must be quantified,
+explained, assigned and monitored until resolution.
+
+Start by presenting the proposed technical architecture,
+SAP data mapping requirements, KPI dictionary, dashboard
+wireframes and implementation roadmap.
+
+Do not fabricate data or claim SAP integration is working
+until an actual connection has been established and tested.
+</textarea>
+</section>
+
+<section class="panel">
+<h2>Implementation Recommendation</h2>
+<p><strong>Recommended approach:</strong> Start with SAP HANA integration and a Power BI executive dashboard, then add AI forecasting and automated management reviews.</p>
+<p>Build the initial version with sample data clearly marked as illustrative. Connect actual SAP data only after the IT team approves the integration.</p>
+</section>
+
+</main>
+
+<footer>
+CEO Management Intelligence System | Master Project Specification
+</footer>
+
+<script>
+function copyPrompt() {
+  const box = document.getElementById("masterPrompt");
+  box.select();
+  box.setSelectionRange(0, box.value.length);
+  navigator.clipboard.writeText(box.value)
+    .then(() => alert("Master prompt copied successfully."))
+    .catch(() => alert("Please select and copy the prompt manually."));
+}
+function downloadPrompt() {
+  const text = document.getElementById("masterPrompt").value;
+  const blob = new Blob([text], {type:"text/plain;charset=utf-8"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "CEO_Dashboard_Master_Prompt.txt";
+  a.click();
+  URL.revokeObjectURL(url);
+}
+</script>
+
+</body>
+</html>
